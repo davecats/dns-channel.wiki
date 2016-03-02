@@ -1,3 +1,3 @@
 # dns-channel
 
->testest
+A possibly **simple** and **efficient** tool to do DNS
